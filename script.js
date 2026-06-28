@@ -51,7 +51,7 @@ Para o mundo uma luz`,
     sign: "~Minha melhor amigaaa, feliz aniversário"
   },
   {
-    label: "Não te conheço a muito tempo",
+    label: "Tempo",
     sub: "caixinha 3",
     title: "",
     body: `Não te conheço a muito tempo
